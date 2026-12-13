@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="218" viewBox="0 0 960 218" role="img" aria-label="Phasor — Local-First Multi-Agent Orchestration & Delivery Workbench">
+  <!-- Hard ink offset shadow (Ligne Claire / Comic print) -->
+  <rect x="7" y="7" width="948" height="206" rx="10" fill="#26211d"/>
+  <!-- Warm parchment card matching workshop.jpg -->
+  <rect x="2" y="2" width="948" height="206" rx="10" fill="#f7f1e3" stroke="#26211d" stroke-width="2.5"/>
+  <!-- Inner double-rule frame -->
+  <rect x="10" y="10" width="932" height="190" rx="6" fill="none" stroke="#d4c7ad" stroke-width="1.2"/>
+
+  <!-- Top Left Ribbon Tag -->
+  <rect x="28" y="24" width="218" height="26" rx="4" fill="#b45309" stroke="#26211d" stroke-width="1.8"/>
+  <text x="137" y="41" text-anchor="middle" fill="#fdfaf2" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">NO.01 · 左翼主控台 / PRIMARY</text>
+  <text x="260" y="42" fill="#6b5f50" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="600">emo-xiaoyu/Phasor</text>
+
+  <!-- Title -->
+  <text x="28" y="88" fill="#26211d" font-family="Georgia, 'Times New Roman', 'PingFang SC', 'Microsoft YaHei', serif" font-size="34" font-weight="700">Phasor</text>
+  <text x="156" y="86" fill="#9a3412" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700">— 本地优先的跨平台多 Agent 编排与交付工作台</text>
+
+  <!-- Bilingual Description -->
+  <text x="28" y="114" fill="#574d41" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5">Local-first cross-platform multi-agent orchestration &amp; delivery workbench.</text>
+  <text x="28" y="142" fill="#2e2822" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5">统一 ACP v1.0 协议与 47 个内置 MCP 工具，集空间画布多引擎并排协作、任务看板 2.0、</text>
+  <text x="28" y="162" fill="#2e2822" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5">聊天内联交互预览与独立后台 Daemon 于一体（Windows · macOS · Linux）。</text>
+
+  <!-- Bottom Hand-Inked Spec Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600">
+    <rect x="28" y="172" width="106" height="22" rx="4" fill="#ede4cf" stroke="#26211d" stroke-width="1.2"/>
+    <text x="81" y="187" text-anchor="middle" fill="#26211d">TypeScript 5.8</text>
+
+    <rect x="142" y="172" width="76" height="22" rx="4" fill="#ede4cf" stroke="#26211d" stroke-width="1.2"/>
+    <text x="180" y="187" text-anchor="middle" fill="#26211d">React 19</text>
+
+    <rect x="226" y="172" width="94" height="22" rx="4" fill="#ede4cf" stroke="#26211d" stroke-width="1.2"/>
+    <text x="273" y="187" text-anchor="middle" fill="#26211d">Electron 34</text>
+
+    <rect x="328" y="172" width="114" height="22" rx="4" fill="#ede4cf" stroke="#26211d" stroke-width="1.2"/>
+    <text x="385" y="187" text-anchor="middle" fill="#9a3412">Unified ACP v1</text>
+
+    <rect x="450" y="172" width="106" height="22" rx="4" fill="#ede4cf" stroke="#26211d" stroke-width="1.2"/>
+    <text x="503" y="187" text-anchor="middle" fill="#26211d">47 MCP Tools</text>
+  </g>
+
+  <!-- Right Side: Hand-Inked Brass Astrolabe Emblem -->
+  <g transform="translate(838, 106)">
+    <circle cx="0" cy="0" r="64" fill="#efe6d2" stroke="#26211d" stroke-width="2"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#b45309" stroke-width="1.8"/>
+    <ellipse cx="0" cy="0" rx="50" ry="22" fill="none" stroke="#26211d" stroke-width="1.5" transform="rotate(-24)"/>
+    <ellipse cx="0" cy="0" rx="50" ry="22" fill="none" stroke="#26211d" stroke-width="1.5" transform="rotate(24)"/>
+    <line x1="0" y1="-64" x2="0" y2="64" stroke="#26211d" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <circle cx="0" cy="0" r="14" fill="#e5b869" stroke="#26211d" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="5" fill="#fdfaf2" stroke="#26211d" stroke-width="1.2"/>
+    <!-- Arrow button pill -->
+    <rect x="-46" y="54" width="92" height="22" rx="11" fill="#26211d"/>
+    <text x="0" y="69" text-anchor="middle" fill="#f7f1e3" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700">OPEN REPO →</text>
+  </g>
+</svg>

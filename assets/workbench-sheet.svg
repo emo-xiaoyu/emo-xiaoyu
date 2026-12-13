@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="366" viewBox="0 0 960 366" role="img" aria-label="About xiaoyu and On the Workbench">
+  <!-- Hard ink offset shadow -->
+  <rect x="7" y="7" width="948" height="354" rx="10" fill="#26211d"/>
+  <!-- Warm parchment base -->
+  <rect x="2" y="2" width="948" height="354" rx="10" fill="#f7f1e3" stroke="#26211d" stroke-width="2.5"/>
+  <rect x="10" y="10" width="932" height="338" rx="6" fill="none" stroke="#d4c7ad" stroke-width="1.2"/>
+
+  <!-- Section 1: About 小玉 -->
+  <text x="30" y="42" fill="#9a3412" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">ABOUT THE MAKER · 关于工坊主人</text>
+  <text x="920" y="42" text-anchor="end" fill="#6b5f50" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">小玉 · xiaoyu</text>
+  <line x1="30" y1="54" x2="922" y2="54" stroke="#26211d" stroke-width="1.5"/>
+
+  <text x="30" y="82" fill="#26211d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">你好，我是小玉。三年生产级后端与 AI Agent 落地经验，Java / Python / TypeScript / Rust 多栈背景。</text>
+  <text x="30" y="104" fill="#2e2822" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5">比起堆概念，更喜欢把前沿的多智能体协作、上下文工程与 MCP / A2A / ACP 协议，做成每天真正在用的本地工具和稳定跑在生产环境的系统。</text>
+  <text x="30" y="128" fill="#574d41" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13">AI Agent engineer with 3+ years of production backend experience — building local-first multi-agent workbenches &amp; cross-harness workflows.</text>
+
+  <!-- Section 2: On the Workbench -->
+  <text x="30" y="168" fill="#3b5b75" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">ON THE WORKBENCH · 工作台工具箱</text>
+  <line x1="30" y1="180" x2="922" y2="180" stroke="#26211d" stroke-width="1.5"/>
+
+  <!-- 5 Clean Non-Wrapping Rows -->
+  <g font-size="11.8">
+    <!-- Row 1 -->
+    <rect x="30" y="192" width="144" height="26" rx="4" fill="#e8ddc5" stroke="#26211d" stroke-width="1.2"/>
+    <text x="102" y="209" text-anchor="middle" fill="#26211d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="700">Agent &amp; 编排</text>
+    <text x="190" y="209" fill="#2e2822" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">Unified ACP · MCP · A2A · LangGraph · OpenAI Agents SDK · DeepAgents · AgentScope</text>
+
+    <!-- Row 2 -->
+    <rect x="30" y="224" width="144" height="26" rx="4" fill="#e8ddc5" stroke="#26211d" stroke-width="1.2"/>
+    <text x="102" y="241" text-anchor="middle" fill="#26211d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="700">检索与评测</text>
+    <text x="190" y="241" fill="#2e2822" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">LightRAG · GraphRAG · LlamaIndex · Milvus · Neo4j · Langfuse · LangSmith · Ragas</text>
+
+    <!-- Row 3 -->
+    <rect x="30" y="256" width="144" height="26" rx="4" fill="#e8ddc5" stroke="#26211d" stroke-width="1.2"/>
+    <text x="102" y="273" text-anchor="middle" fill="#26211d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="700">工程与协议</text>
+    <text x="190" y="273" fill="#2e2822" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">Context Engineering · Harness Engineering · Multi-Agent · Sandbox · Skill · Memory</text>
+
+    <!-- Row 4 -->
+    <rect x="30" y="288" width="144" height="26" rx="4" fill="#e8ddc5" stroke="#26211d" stroke-width="1.2"/>
+    <text x="102" y="305" text-anchor="middle" fill="#26211d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="700">桌面与后端</text>
+    <text x="190" y="305" fill="#2e2822" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">TypeScript · Python · Java · Rust · Electron · React 19 · FastAPI · Spring Boot · PG · Docker</text>
+
+    <!-- Row 5 -->
+    <rect x="30" y="320" width="144" height="26" rx="4" fill="#e8ddc5" stroke="#26211d" stroke-width="1.2"/>
+    <text x="102" y="337" text-anchor="middle" fill="#26211d" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="700">采集自动化</text>
+    <text x="190" y="337" fill="#2e2822" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">Playwright · crawl4ai · Scrapling · Scrapy</text>
+  </g>
+</svg>
